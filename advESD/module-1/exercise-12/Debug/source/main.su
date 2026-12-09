@@ -1,5 +1,0 @@
-../source/main.c:34:5:main	16	static
-../source/main.c:67:13:print_one	24	static
-../source/main.c:82:13:print_two	24	static
-../source/main.c:94:13:print_three	24	static
-../source/main.c:106:13:print_error	16	static
